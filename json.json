@@ -1,0 +1,23 @@
+{
+  "intents": [
+    {
+      "name": "open_google",
+      "phrases": ["open google", "open the browser", "go to google", "search the web"],
+      "action": { "type": "open_url", "url": "https://www.google.com" },
+      "reply": "Opening Google."
+    },
+    {
+      "name": "say_time",
+      "phrases": ["what time is it", "tell me the time", "current time"],
+      "action": { "type": "say_time" },
+      "reply": ""
+    },
+    {
+      "name": "run_command",
+      "phrases": ["list files", "show files in folder", "ls folder"],
+      "action": { "type": "shell", "cmd": "ls -la" },
+      "reply": "Listing files."
+    }
+  ],
+  "default_reply": "Sorry, I didn't understand that."
+}
